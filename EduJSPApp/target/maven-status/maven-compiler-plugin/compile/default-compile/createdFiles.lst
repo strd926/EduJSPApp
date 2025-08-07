@@ -1,0 +1,12 @@
+com\darwinruiz\edujspapp\services\ProfesorService.class
+com\darwinruiz\edujspapp\controllers\CarrerasControlador.class
+com\darwinruiz\edujspapp\controllers\AlumnoControlador.class
+com\darwinruiz\edujspapp\models\Profesor.class
+com\darwinruiz\edujspapp\models\Carrera.class
+com\darwinruiz\edujspapp\services\AlumnoService.class
+com\darwinruiz\edujspapp\models\Alumno.class
+com\darwinruiz\edujspapp\repositories\CarrerasRepositorio.class
+com\darwinruiz\edujspapp\repositories\AlumnoRepositorio.class
+com\darwinruiz\edujspapp\repositories\ProfesorRepositorio.class
+com\darwinruiz\edujspapp\services\CarrerasService.class
+com\darwinruiz\edujspapp\controllers\ProfesorControlador.class
